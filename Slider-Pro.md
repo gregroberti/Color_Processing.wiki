@@ -1,0 +1,15 @@
+Keyboard Shortcuts:
+- 'c' will clear the color palette (sets all presets to white)
+- Arrow keys navigate the color palette (and live preview palette)
+- 0-9 will select the corresponding color preset button
+- Enter will set the selected button to the slider values
+- Backspace will undo changes to your selected button
+- Delete will 'reset' a button (white/black)
+-/+ Toggles "brightness" (lowers/raises all slider values equally)
+- Space bar toggles live preview
+- F11 will decrease the size of your color palette
+- F12 will increase the size of your color palette
+- Page Up will increase the number of live preview buttons
+- Page Down will decrease the number of live preview buttons
+- Home will increase the speed of live preview playback
+- End will decrease the speed of live preview playback
